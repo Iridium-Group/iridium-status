@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T23:14:57.515Z",
+  "updatedAt": "2027-01-01T03:55:41.921Z",
   "overall": "partial",
   "services": [
     {
       "id": "website",
       "state": "up",
-      "checkedAt": "2026-12-31T23:14:57.163Z",
+      "checkedAt": "2027-01-01T03:55:41.451Z",
       "status": 200,
-      "latencyMs": 154,
+      "latencyMs": 291,
       "attempts": 1,
       "name": "Website",
       "url": "https://iridium-group.github.io/iridium/",
@@ -17,9 +17,9 @@
     {
       "id": "docs",
       "state": "down",
-      "checkedAt": "2026-12-31T23:14:57.235Z",
+      "checkedAt": "2027-01-01T03:55:41.368Z",
       "status": 404,
-      "latencyMs": 88,
+      "latencyMs": 13,
       "attempts": 2,
       "error": "expected status 200, got 404",
       "name": "Documentation",
@@ -29,9 +29,9 @@
     {
       "id": "github",
       "state": "up",
-      "checkedAt": "2026-12-31T23:14:57.514Z",
+      "checkedAt": "2027-01-01T03:55:41.921Z",
       "status": 200,
-      "latencyMs": 477,
+      "latencyMs": 672,
       "attempts": 1,
       "name": "GitHub organization",
       "url": "https://github.com/Iridium-Group",
